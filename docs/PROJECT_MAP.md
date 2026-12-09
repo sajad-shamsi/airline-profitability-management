@@ -1,67 +1,41 @@
-# Project Map
-## Airline Profitability Management
+# 🗺️ Project Map
 
-## 1. Project Execution Framework
+## Product Direction
 
 ```mermaid
 flowchart TD
-    A["1. Design Thinking<br/>Problem Discovery & User Research"]
-    B["2. Lean Startup<br/>Assumption Validation & MVP"]
-    C["3. CRISP-DM<br/>Data & AI Development"]
-    D["4. Research & Validation<br/>Evaluation & Academic Paper"]
-
-    A --> B --> C --> D
-    D -. "Feedback & Iteration" .-> A
+    F[Shared Data Foundations] --> A[Cost Intelligence]
+    A --> B[Revenue Intelligence]
+    A --> C[Integrated Profit Optimization]
+    B --> C
 ```
 
-## 2. Product Scope
+## 🔬 How we're approaching it
 
 ```mermaid
 flowchart LR
-    A["Phase 1<br/>Cost Intelligence"]
-    B["Phase 2<br/>Revenue Intelligence"]
-    C["Phase 3<br/>Integrated Profit Optimization"]
-
-    A --> B --> C
+    A[Design Thinking] --> B[Lean Startup]
+    B --> C[CRISP-DM]
+    C --> D[Research and Validation]
+    D -. Iteration .-> A
 ```
 
-**Core Principle:** Profitability is the ultimate objective. Cost and revenue must be evaluated together, not optimized independently.
-
-Shared data foundations will support their integration from the beginning.
-
-## 3. Technology Stack
+## 🛠️ Workspace
 
 ```mermaid
-flowchart TB
-    G["GitHub<br/>Central Project Repository"]
+flowchart TD
+    A[Airline Profitability Management]
 
-    G --> D["Documentation & Version Control"]
-    G --> P["GitHub Projects<br/>Roadmap & Task Management"]
+    A --> B[GitHub Projects]
+    A --> C[GitHub Wiki]
+    A --> D[GitHub Repository]
 
-    F["Figma<br/>UX/UI Design"]
-    Z["Zotero<br/>Academic Research"]
-    V["VS Code<br/>Software Development"]
-    J["Jupyter<br/>Data Analysis & AI Experiments"]
+    B --> E[Milestones and Kanban]
+    C --> F[Research and Product Knowledge]
+    D --> G[Engineering and Experiments]
+
+    H[Zotero] --> F
+    I[Figma] --> F
+    J[VS Code] --> G
+    K[Jupyter] --> G
 ```
-
-## 4. Working Model
-
-**Execution:** Solo Product Owner + AI-Assisted Development
-
-- Human-led product direction and decisions.
-- AI-assisted research, analysis, and development.
-- Incremental implementation and continuous validation.
-- Document important decisions and assumptions.
-
-## 5. Documentation Principles
-
-- Concise and structured.
-- Easy to read and maintain.
-- Evidence-based and actionable.
-- Maximum useful information with minimum content.
-
-## 6. Current Status
-
-**Current Stage:** Project Initialization
-
-**Next Milestone:** Design Thinking — Problem Discovery.
