@@ -1,23 +1,27 @@
-# Airline Profitability Management
+# ✈️ Airline Profitability Management
 
-A decision-support platform for airline cost, revenue, and profitability optimization.
+What actually makes an airline profitable?
 
-## Objective
+Cheaper operations, higher fares, fuller flights? Things get interesting when you start looking at how these decisions affect one another.
 
-Develop and validate data-driven solutions that improve airline profitability while accounting for operational and commercial constraints.
+This project explores airline economics through business research, data analysis, and software development, with the goal of building something airlines could actually use.
 
-## Product Scope
+## 🗺️ What's the plan?
 
-- Cost Intelligence
-- Revenue Intelligence
-- Integrated Profit Optimization
+- **Cost Intelligence** — Understand where the money goes.
+- **Revenue Intelligence** — Understand where the money comes from.
+- **Profit Optimization** — Bring the two together and explore better decisions.
 
-## Status
+## 🔍 Where we are
 
-In development — Cost Management Problem Discovery.
+Starting with airline cost management, exploring real industry problems before deciding what to build.
 
-## Explore
+## 🎯 Where we're heading
 
-- [Knowledge Base](https://github.com/sajad-shamsi/airline-profitability-management/wiki)
+A practical, research-backed product that helps airlines make better financial and commercial decisions.
+
+## 📂 Explore the project
+
+- [Research & Findings](https://github.com/sajad-shamsi/airline-profitability-management/wiki)
 - [Project Roadmap](https://github.com/users/sajad-shamsi/projects/1)
 - [Project Map](docs/PROJECT_MAP.md)
