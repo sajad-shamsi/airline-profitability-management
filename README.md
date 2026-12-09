@@ -2,32 +2,38 @@
 
 What actually makes an airline profitable?
 
-Cheaper operations, higher fares, fuller flights? Things get interesting when you start looking at how these decisions affect one another.
+Cheaper operations, higher fares, fuller flights? The interesting problems sit in how these decisions affect one another.
 
-This project explores airline economics through business research, data analysis, and software development, with the goal of building something airlines could actually use.
+This project explores airline economics through research, data analysis, and software development—with the goal of building tools that solve meaningful problems for airlines.
 
-## 🔍 Where we are
+## 🔍 Research first
 
-Starting with shared problem discovery across airline costs, revenue, and profitability. Before deciding what to build, we're exploring how airline economics works, where decisions connect, and which problems matter to the people making them.
+The main path starts with shared research across costs, revenue, and profitability. Secondary research builds the initial knowledge base; stakeholder research then tests and refines it before product opportunities are prioritized.
 
-Research will combine industry sources, financial and operational data, existing solutions, and conversations with airline professionals. Findings and assumptions will be documented and challenged as we learn.
+## 🧭 Product paths
 
-## 🧭 Product direction
+**Main path — Profitability**
+- **P1: Research** — Secondary research and the initial airline-economics knowledge base.
+- **P2: Design Thinking** — Stakeholder interviews, problem discovery, definition, and prioritization.
+- **P3: Integrated Profit Optimization** — Connect cost and revenue capabilities and develop the integrated view.
+- **P4: Research & Validation** — Evaluate business impact, technical performance, usability, and research contribution.
 
-- **Cost Intelligence** — Understand airline cost structures, drivers, and decisions.
-- **Revenue Intelligence** — Understand revenue streams, demand, pricing, and commercial decisions.
-- **Integrated Profit Optimization** — Explore how cost, revenue, and operational decisions affect profitability together.
+**Cost Intelligence**
+- **C1: Lean Startup** — Validate cost-management opportunities, test assumptions, and define an MVP.
+- **C2: CRISP-DM & Development** — Apply data understanding, preparation, modeling, development, and evaluation where appropriate.
 
-These are connected areas of investigation, not separate discovery phases. Cost Intelligence is the initial intended development focus, but research may change what deserves attention first. Capabilities will be developed incrementally.
+**Revenue Intelligence**
+- **R1: Lean Startup** — Validate revenue-management opportunities, test assumptions, and define an MVP.
+- **R2: CRISP-DM & Development** — Apply data understanding, preparation, modeling, development, and evaluation where appropriate.
 
-**Profitability is the overarching objective:** cost and revenue decisions need to be understood together, not optimized in isolation.
+The shared discovery comes before the two product branches. Cost Intelligence is the initial development priority, subject to evidence from research. Both branches are developed incrementally and feed into the overarching profitability objective.
 
-## 🎯 Where we're heading
+## 🔁 How the work evolves
 
-A practical, research-backed product that helps airlines make better financial and commercial decisions.
+Research, Design Thinking, Lean Startup, and validation can overlap and repeat. CRISP-DM is used when a capability genuinely requires analytical or machine-learning workflows; it is not a mandatory step for every feature.
 
 ## 📂 Explore the project
 
 - [Research & Findings](https://github.com/sajad-shamsi/airline-profitability-management/wiki)
-- [Project Roadmap](https://github.com/users/sajad-shamsi/projects/1)
+- [Project Board](https://github.com/users/sajad-shamsi/projects/1)
 - [Project Map](docs/PROJECT_MAP.md)
