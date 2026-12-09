@@ -1,117 +1,82 @@
 # 🗺️ Project Map
 
-## 🎯 Product direction
+## 🎯 Shared path — Profitability
 
-Profitability is the overarching objective. Cost, revenue, and operational decisions are interconnected, so discovery starts by exploring all three together.
-
-```mermaid
-flowchart TD
-    P[Airline Profitability<br/>Overarching Objective]
-    D[Shared Problem Discovery]
-    C[Cost Economics & Decisions]
-    R[Revenue Economics & Decisions]
-    O[Operational & Commercial Interdependencies]
-    Q[Problem Prioritization]
-    I[Incremental Product Development]
-    CI[Cost Intelligence<br/>Initial intended focus]
-    X[Further capabilities<br/>guided by evidence]
-
-    P --> D
-    D --> C
-    D --> R
-    D --> O
-    C --> Q
-    R --> Q
-    O --> Q
-    Q --> I
-    I --> CI
-    I --> X
-    I -. Learn and reprioritize .-> Q
-    CI -. Evaluate alongside revenue effects .-> P
-    X -. Evaluate business impact .-> P
-```
-
-Cost Intelligence is the initial intended development focus, not a predetermined outcome of discovery. Research findings may change the order and scope of product capabilities.
-
-## 🔬 How we're discovering problems
-
-Secondary and primary research inform one another. The process is iterative, not a one-way handoff.
+Profitability is the overarching objective. Research and problem discovery are shared across cost, revenue, and the decisions connecting them.
 
 ```mermaid
 flowchart TD
-    A[Secondary Research]
-    B[Initial Knowledge Base]
-    C[Primary Research<br/>Airline professionals]
-    D[Compare evidence, perspectives<br/>and assumptions]
-    E[Refine questions and research]
-    F[Problem Prioritization]
-    G[Promising problem statements]
+    P[Profitability<br/>Main Path]
+    P1[P1 · Research<br/>Secondary research & initial knowledge base]
+    P2[P2 · Design Thinking<br/>Stakeholder research, discovery & prioritization]
+    P3[P3 · Integrated Profit Optimization<br/>Connect cost and revenue capabilities]
+    P4[P4 · Research & Validation<br/>Business, technical & scientific evaluation]
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> A
-    D --> F
-    F --> G
-    G -. Gaps or weak evidence .-> E
+    P --> P1 --> P2 --> P3 --> P4
+    P4 -. Findings and gaps .-> P1
+    P4 -. Revisit problems and assumptions .-> P2
 ```
 
-Research covers academic and industry sources, airline financial statements, operational data, public datasets, existing products, and professional perspectives. AI-assisted research can help explore material, but important claims must be checked against original sources.
+### P1 · Research
 
-The knowledge base distinguishes verified facts, attributed perspectives, hypotheses, and unanswered questions. A problem is not validated merely because it appears in published material or a small number of interviews.
+Build the initial knowledge base through secondary research: airline economics, cost and revenue structures, industry practices, financial and operational drivers, existing solutions, and open research questions. Record sources and distinguish established facts from hypotheses and unknowns.
 
-## 🧭 From discovery to development
+### P2 · Design Thinking
 
-Problems are compared by business and financial impact, frequency and severity, stakeholder needs, existing alternatives and their limitations, data availability, and feasibility.
+Use stakeholder interviews and other primary research to challenge the initial picture, refine the knowledge base, discover and define problems, and prioritize opportunities across all three areas. Secondary and primary research may overlap.
 
-```mermaid
-flowchart LR
-    A[Evidence and stakeholder insights]
-    B[Problem inventory]
-    C[Prioritize and validate]
-    D[Select a product opportunity]
-    E[Build a capability incrementally]
-    F[Evaluate business impact]
-    A --> B --> C --> D --> E --> F
-    F -. New evidence .-> B
-```
+### P3 · Integrated Profit Optimization
 
-The aim is sufficient discovery to identify and prioritize promising problems—not exhaustive knowledge of the airline industry.
+Bring validated cost and revenue capabilities together. Additional discovery, validation, modeling, and development may be needed to understand interactions and improve decisions at the profitability level.
 
-## 🔁 Project execution framework
+### P4 · Research & Validation
+
+Evaluate business impact, technical performance, usability, scientific validity, and potential academic contribution. Findings may send the project back to earlier research or design work.
+
+## 🌿 Product branches
+
+After shared discovery, cost and revenue opportunities can be validated and developed as separate but connected product branches.
 
 ```mermaid
 flowchart TD
-    A[Design Thinking<br/>Problem Discovery & User Research]
-    B[Lean Startup<br/>Assumption Validation & MVP]
-    C[CRISP-DM<br/>Data & AI Development]
-    D[Research & Validation<br/>Evaluation & Learning]
-
-    A --> B --> C --> D
-    D -. Feedback & Iteration .-> A
+    D[Shared Discovery<br/>P1 + P2]
+    D --> C1[C1 · Cost Intelligence<br/>Lean Startup]
+    D --> R1[R1 · Revenue Intelligence<br/>Lean Startup]
+    C1 --> C2[C2 · CRISP-DM & Development]
+    R1 --> R2[R2 · CRISP-DM & Development]
+    C2 --> I[P3 · Integrated Profit Optimization]
+    R2 --> I
+    I --> V[P4 · Research & Validation]
+    V -. Learning loop .-> D
+    V -. Re-test assumptions .-> C1
+    V -. Re-test assumptions .-> R1
 ```
+
+### Branch 1 — Cost Intelligence
+
+- **C1: Lean Startup** — Validate cost-management opportunities, test solution hypotheses, and define the MVP.
+- **C2: CRISP-DM & Development** — Apply data understanding, preparation, modeling, software development, and evaluation where justified.
+
+### Branch 2 — Revenue Intelligence
+
+- **R1: Lean Startup** — Validate revenue-management opportunities, test solution hypotheses, and define the MVP.
+- **R2: CRISP-DM & Development** — Apply data understanding, preparation, modeling, software development, and evaluation where justified.
+
+Cost Intelligence is the initial intended development priority, not a fixed product commitment. Research may change the order or scope of either branch. Capabilities should be built incrementally.
+
+## 🔁 Execution logic
+
+- Research and problem discovery are conducted jointly across cost, revenue, and profitability.
+- Product-specific validation and development branch out after shared discovery.
+- Design Thinking, Lean Startup, and validation can overlap, recur, and inform one another.
+- CRISP-DM is applied when analytical or machine-learning requirements make it useful—not by default.
+- Cost and revenue capabilities converge in integrated profitability work.
+- Evaluation feeds new evidence back into research, discovery, and product hypotheses.
 
 ## 🛠️ Workspace
 
-```mermaid
-flowchart TD
-    A[Airline Profitability Management]
-
-    A --> B[GitHub Projects]
-    A --> C[GitHub Wiki]
-    A --> D[GitHub Repository]
-
-    B --> E[Milestones and Kanban]
-    C --> F[Business Research, Evidence<br/>Stakeholder Insights & Decisions]
-    D --> G[Documentation, Engineering<br/>and Experiments]
-
-    H[Zotero] --> F
-    I[Figma] --> G
-    J[VS Code] --> G
-    K[Jupyter] --> G
-```
-
-- **GitHub Wiki:** central knowledge base for research findings, sources, stakeholder insights, and product decisions.
-- **GitHub Projects:** milestone-based planning with Kanban execution.
-- **Repository:** project documentation, engineering work, and experiments.
+- **GitHub Projects:** one Kanban board for execution, using milestones to represent the main path and product branches.
+- **GitHub Wiki:** central knowledge base for sources, research findings, stakeholder insights, and decisions.
+- **Repository:** project documentation, code, and experiments.
+- **Zotero:** literature and source management.
+- **Figma, VS Code, and Jupyter:** design, engineering, and analysis as needed.
