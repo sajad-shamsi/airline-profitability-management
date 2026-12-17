@@ -1,39 +1,19 @@
 # ✈️ Airline Profitability Management
 
-What actually makes an airline profitable?
+What makes an airline profitable? Costs, revenue, and operational decisions interact in ways that make the answer worth exploring.
 
-Cheaper operations, higher fares, fuller flights? The interesting problems sit in how these decisions affect one another.
+We are researching real airline business problems and building practical tools where evidence shows they can help. Product priorities follow what we learn from industry professionals, available data, and experiments.
 
-This project explores airline economics through research, data analysis, and software development—with the goal of building tools that solve meaningful problems for airlines.
+## 🔁 Learn → Build → Measure → Learn
 
-## 🔍 Research first
+- **M1: Learn** — Study airline economics, speak with practitioners, assess existing solutions and data, and select a worthwhile problem.
+- **M2: Build** — Develop the smallest practical solution for that problem, using software, analytics, optimization, or AI/ML where they add measurable value.
+- **M3: Measure** — Test success metrics and business impact, gather feedback, and decide what to improve or investigate next.
 
-The main path starts with shared research across costs, revenue, and profitability. Secondary research builds the initial knowledge base; stakeholder research then tests and refines it before product opportunities are prioritized.
+We repeat the cycle as the product evolves. Methods such as Design Thinking and CRISP-DM are available when useful, not mandatory phases. Research findings and assumptions should remain traceable to their sources.
 
-## 🧭 Product paths
+## Explore
 
-**Main path — Profitability**
-- **P1: Research** — Secondary research and the initial airline-economics knowledge base.
-- **P2: Design Thinking** — Stakeholder interviews, problem discovery, definition, and prioritization.
-- **P3: Integrated Profit Optimization** — Connect cost and revenue capabilities and develop the integrated view.
-- **P4: Research & Validation** — Evaluate business impact, technical performance, usability, and research contribution.
-
-**Cost Intelligence**
-- **C1: Lean Startup** — Validate cost-management opportunities, test assumptions, and define an MVP.
-- **C2: CRISP-DM & Development** — Apply data understanding, preparation, modeling, development, and evaluation where appropriate.
-
-**Revenue Intelligence**
-- **R1: Lean Startup** — Validate revenue-management opportunities, test assumptions, and define an MVP.
-- **R2: CRISP-DM & Development** — Apply data understanding, preparation, modeling, development, and evaluation where appropriate.
-
-The shared discovery comes before the two product branches. Cost Intelligence is the initial development priority, subject to evidence from research. Both branches are developed incrementally and feed into the overarching profitability objective.
-
-## 🔁 How the work evolves
-
-Research, Design Thinking, Lean Startup, and validation can overlap and repeat. CRISP-DM is used when a capability genuinely requires analytical or machine-learning workflows; it is not a mandatory step for every feature.
-
-## 📂 Explore the project
-
-- [Research & Findings](https://github.com/sajad-shamsi/airline-profitability-management/wiki)
-- [Project Board](https://github.com/users/sajad-shamsi/projects/1)
-- [Project Map](docs/PROJECT_MAP.md)
+- [Research and findings](https://github.com/sajad-shamsi/airline-profitability-management/wiki)
+- [Project board](https://github.com/users/sajad-shamsi/projects/1)
+- [Project map](docs/PROJECT_MAP.md)
